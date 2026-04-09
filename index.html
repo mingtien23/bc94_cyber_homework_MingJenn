@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <img src="./img/logo.png" alt="" srcset="">
+    </div>
+    <div><h1 style="background-color: #a52a2a;">KFC</h1></div>
+    <div>
+        <a href="#gioithieu">Giới thiệu</a><br>
+        <a href="#phattrien">Phát Triển</a><br>
+        <a href="./img/news.html">Đi tới trang Tin Tức</a><br>
+        <a href="#khuyenmai">Đi tới trang Khuyến mãi</a>
+        <!-- để tự cuộn xuống dùng id chứ ko dùng class
+        id -> chỉ được sử dụng 1 lần trong 1 trang, "#" để gọi id
+        class -> có thể sử dụng nhiều lần trong 1 trang, "." để gọi class
+        -->
+    </div>
+    <div id="gioithieu" style="color: white;background-color: #a52a2a;">
+        <h3>Giới thiệu KFC</h3>
+        <p>Giới thiêu KFC
+KFC là cụm từ viết tắt của Kentucky Fried Chicken - Gà Rán Kentucky, một trong các thương hiệu thuộc Tập đoàn Yum Brands Inc (Hoa Kỳ). KFC chuyên về các sản phẩm gà rán và nướng, với các món ăn kèm theo và các loại sandwiches chế biến từ thịt gà tươi. Hiện nay đang có hơn 20.000 nhà hàng KFC tại 109 quốc gia và vùng lãnh thổ trên toàn thế giới.
+</p>
+<p style="color: black;">
+     KFC nổi tiếng thế giới với công thức chế biến gà rán truyền thống.Original Recipe, được tạo bởi cùng một công thức pha trộn bí mật 11 loại thảo mộc và gia vị khác nhau do Đại tá Harland Sanders hoàn thiện hơn nửa thế kỷ trước.
+</p>
+<p>
+     Ngoài thực đơn gà rán, KFC còn đa dạng hóa sản phẩm tạo nên thực đơn vô cùng phong phú dành cho người tiêu dùng trên toàn thế giới có thể thưởng thức hơn 300 món ăn khác nhau từ món gà nướng tại thị trường Việt Nam cho tới sandwich cá hồi tại Nhật Bản.
+</p>
+<img src="./img/about-pic-1.png" alt="" srcset="">
+    </div>
+    <div id="phattrien" style="color: white;background-color: #a52a2a;">
+        <h3>CÁC CỘT MỐC PHÁT TRIỂN NHÀ HÀNG ĐẦU TIÊN TẠI CÁC TỈNH THÀNH</h3>
+        <ul>
+            <li>Tháng 12/1997 - TP.HCM</li>
+            <li>Tháng 06/2006 - Hà Nội</li>
+            <li>Tháng 08/2006 - Hải Phòng & Cần Thơ</li>
+            <li>Tháng 07/2007 - Đồng Nai – Biên Hòa</li>
+            <li>Tháng 01/2008 - Vũng Tàu</li>
+            <li>Tháng 05/2008 - Huế</li>
+            <li>Tháng 11/2009 - Đà Nẵng</li>
+        </ul>
+        <img src="./img/about-pic-3.png" alt="" srcset="">
+    </div>
+    <div><h3>Bảng Giá Nước đi kèm của KFC</h3>
+    <table border="1px" width="900px;" height="800px" align="center">
+        <!-- 
+        Colspan: hợp nhất các cột lại với nhau
+        Rowspan: hợp nhất các hàng lại với nhau
+        -->
+        <tr>
+            <th colspan="2">Name</th>
+            <th>Type</th>
+            <th>Price</th>
+            
+            <div>
+            <tr>
+                <td colspan="2" rowspan="2" background="./img/greentea.jpg" style="text-align: right;font-weight: bold;">Green Tea</td>
+                <td>Hot</td>
+                <td rowspan="2" style="text-align: center;">25.000vnd</td>
+            </tr>
+            <tr>
+                <td style="text-align: right;" >Cold</td>
+            </tr>
+        </div>
+        <div>
+            <tr>
+                <td colspan="2" rowspan="2" background="./img/blacktea.jpg" style="text-align: center;font-weight: bold;">Green Tea</td>
+                <td>Hot</td>
+                <td rowspan="2" style="text-align: center;">28.000vnd</td>
+            </tr>
+            <tr>
+                <td style="text-align: right;" >Cold</td>
+            </tr>
+        </div>
+        <div>
+            <tr>
+                <td colspan="2" rowspan="2" background="./img/olongtea.jpg" style="text-align: left;font-weight: bold;">Green Tea</td>
+                <td>Hot</td>
+                <td rowspan="2" style="text-align: center;">25.000vnd</td>
+            </tr>
+            <tr>
+                <td style="text-align: right;" >Cold</td>
+            </tr>
+        </div>
+            <div>
+            <tr>
+                <td colspan="1" rowspan="3" background="./img/fruit.jpg" style="text-align: center;font-weight: bold;">Fruit Tea</td>
+                <td>Lemon Tea</td>
+                <td rowspan="3" style="text-align: center;">Cold</td>
+                <td style="text-align: center;">30.000vnd</td>
+            </tr>
+            <tr>
+                <td>Apple Tea</td>
+                <td rowspan="2" style="text-align: center;">35.000vnd</td>
+            </tr>
+            <tr>
+                <td>Peach Tea</td>
+            </tr>
+            </div>
+            <div>
+            <tr>
+                <td colspan="1" rowspan="3" background="./img/milktea.png" style="text-align: center;font-weight: bold;">Fruit Tea</td>
+                <td>Green milk tea</td>
+                <td rowspan="3" style="text-align: center;">Hot</td>
+                <td style="text-align: center;">27.000vnd</td>
+            </tr>
+            <tr>
+                <td>Black milk tea</td>
+                <td rowspan="1" style="text-align: center;">30.000vnd</td>
+            </tr>
+            <tr>
+                <td>Olong milk tea</td>
+                <td style="text-align: center;">32.000vnd</td>
+            </tr>
+            </div>
+            
+
+            </tr>
+        </tr>
+    </table>
+    </div>
+</body>
+</html>
