@@ -1,0 +1,29 @@
+.example5 {
+    background: azure;
+    color: rgba(5, 5, 5, 0.453);
+    font-size: 35px;
+    font-weight: 900;
+    text-align: center;
+}
+.example1{
+    background-color: aqua;
+    color: black;
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+}
+.example2,.example3{
+    background-color: aqua;
+    color: black;
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+}
+.example4{
+    background-color: gray;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+}
